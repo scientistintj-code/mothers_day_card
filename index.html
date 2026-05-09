@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mother's Day Wish Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Welcome Section -->
+  <section class="welcome">
+    <h1>HAPPY MOTHER'S DAY</h1>
+    <p class="subtitle">Welcome to your daughter's whimsical wish card 💖✨</p>
+  </section>
+
+  <!-- Memories Section -->
+  <section class="memories">
+    <div class="photo-card" onclick="flipCard(this)">
+      <div class="front">Tap to reveal Memory 1</div>
+      <div class="back"><img src="assets/photo1.jpg" alt="Memory 1"></div>
+    </div>
+    <div class="photo-card" onclick="flipCard(this)">
+      <div class="front">Tap to reveal Memory 2</div>
+      <div class="back"><img src="assets/photo2.jpg" alt="Memory 2"></div>
+    </div>
+    <div class="photo-card" onclick="flipCard(this)">
+      <div class="front">Tap to reveal Memory 3</div>
+      <div class="back"><img src="assets/photo3.jpg" alt="Memory 3"></div>
+    </div>
+    <div class="photo-card" onclick="flipCard(this)">
+      <div class="front">Tap to reveal Memory 4</div>
+      <div class="back"><img src="assets/photo4.jpg" alt="Memory 4"></div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video">
+    <video controls>
+      <source src="assets/video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Envelope Section -->
+  <section class="envelope-section">
+    <div class="envelope" onclick="openEnvelope()">
+      <img src="assets/envelope.png" alt="Envelope" class="envelope-img">
+      <div class="card">
+        <p>
+          Hey mom, Happy Mother's Day! It's the first Mother's Day I am celebrating away from you, but it's all right because I will still be your imperfect try-hard daughter as always. Thank you for being my mom and being there for me even at times I thought I didn’t deserve it — you were there like day (dw Father's Day will come as well).<br><br>
+          All I want from this message is to say that I appreciate how strong a woman you are, and that I have always looked up to you. Whenever friendships or people got tough, I always thought: "What would mommy have done here?"<br><br>
+          I hope you are happy, and even when you are not, you can talk to me. Happiest Mother's Day to the most important woman in my life. I hope you have a good day, and I will do my best at making you proud from now on.
+        </p>
+      </div>
+    </div>
+    <p class="tap-text">✨ Tap me to open ✨</p>
+  </section>
+
+  <!-- Floating Decorations -->
+  <div class="decorations"></div>
+
+  <script src="script.js"></script>
+<!-- Background Music -->
+<audio id="bg-music" autoplay loop>
+  <source src="assets/tumsehi.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+<button class="music-btn" onclick="toggleMusic()">🎵 Toggle Music</button>
+</audio>
+<!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="assets/tumsehi.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+</body>
+</html>
